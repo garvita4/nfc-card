@@ -48,18 +48,18 @@ I made the schematic and layout in KiCad 10. It's a 2 layer board, 85.6 × 54 mm
 If you open it up and see `LA` and `LB` on the same net, don't panic. The antenna is one long track from one to the other, so that's how it should be.
 
 
-
 ## Bill of Materials (BOM)
 
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| NT3H2111W0FT1X NFC chip (SO-8) | 1 | LCSC (C2654859) | | | [Datasheet](https://www.lcsc.com/datasheet/C2654859.pdf) |
-| 100nF Capacitor (0805) | 1 | | | | |
-| 220Ω Resistor (0805) | 1 | | | | |
-| LED (0805, red) | 1 | | | | |
-| PCB | 1 | | | | |
-| Shipping | 1 | | | | |
-| **Grand Total** | | | | | |
+| NT3H2111W0FT1X NFC chip, SO-8 (U1) | 5 | LCSC | $0.95 | $4.750 | [Buy](https://www.lcsc.com/product-detail/C2654859.html) |
+| 100nF 50V capacitor, 0805 (C1) | 5 | KTRON | $0.0088 | $0.044 | [Buy](https://www.ktron.in/product/100nf-50v-ceramic-capacitor-smd-0805/) |
+| 220Ω resistor, 0805 (R1) | 5 | KTRON | $0.0030 | $0.015 | [Buy](https://www.ktron.in/product/resistor-220-ohms-5-1-8w-smd-0805/) |
+| Red LED, 0805 (D1) | 5 | KTRON | $0.0062 | $0.031 | [Buy](https://www.ktron.in/product/smd-red-led-0805/) |
+| PCB, 2 layer, 1.6 mm, HASL (incl. 18% GST) | 5 | Zbotic | $2.018 | $10.089 | [Quote](https://zbotic.in/pcb-manufacturing/) |
+| Shipping | | | | Not quoted yet | |
+| **Total (without shipping)** | | | | **$14.93** | |
+
 
 ## Tools & Technologies
 
