@@ -59,10 +59,3 @@ If you open it up and see `LA` and `LB` on the same net, don't panic. The antenn
 | PCB, 2 layer, 1.6 mm, HASL (incl. 18% GST) | 5 | Zbotic | $2.018 | $10.089 | [Quote](https://zbotic.in/pcb-manufacturing/) |
 | Shipping | | | | Not quoted yet | |
 | **Total (without shipping)** | | | | **$14.93** | |
-
-
-## Tools & Technologies
-
-- **PCB Design:** KiCad 10
-- **NFC Chip:** NXP NT3H2111 (NTAG I²C plus)
-- **Writing the Card:** NFC Tools or a similar app
